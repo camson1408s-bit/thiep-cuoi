@@ -72,7 +72,6 @@
   if (currentEvent) { const sel = document.querySelector('select[name="side"]'); if (sel) sel.value = currentEvent.side; }
   $("f-event").value = eventKey || "";
   ["groom", "bride"].forEach((k) => {
-    $(`${k}-photo`).src = W[k].photo;
     $(`${k}-name`).textContent = W[k].name;
     $(`${k}-bio`).textContent = W[k].bio;
   });
