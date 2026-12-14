@@ -7,14 +7,12 @@ window.WEDDING = {
   groom: {
     name: "Ngọc Hải",
     fullName: "Lê Ngọc Hải",
-    photo: "groom.jpg",
     bio: "Chú bộ đội – vững vàng, chu đáo và luôn là chỗ dựa bình yên.",
     parents: { father: "Ông Lê Duy Thi", mother: "Bà Phạm Thị Luyến", address: "Tiền Hải – Hưng Yên" }
   },
   bride: {
     name: "Cẩm Sơn",
     fullName: "Nguyễn Thị Cẩm Sơn",
-    photo: "bride.jpg",
     bio: "Cô giáo – dịu dàng, yêu trẻ và luôn mang đến nụ cười.",
     parents: { father: "Ông Nguyễn Anh Tuấn", mother: "Bà Phạm Thị Thanh", address: "Lạc Phượng – Hải Phòng" }
   },
